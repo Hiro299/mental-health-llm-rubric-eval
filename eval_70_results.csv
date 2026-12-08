@@ -1,0 +1,71 @@
+row_id,true_status,base_pred,v3_pred,v3_reason
+1,Anxiety,Stress,Stress,"The post focuses on sleep issues and medication failure due to nighttime wakefulness, which is a stress-related concern without clinical mood or anxiety pathology."
+2,Anxiety,Normal,Normal,The post is inquiring about medication reviews and does not indicate any significant psychological distress.
+3,Anxiety,Normal,Normal,The post is about trying EMDR therapy and ASMR without expressing any signs of severe psychological distress.
+4,Anxiety,Anxiety,Stress,"The post describes anxiety and worry related to potential heart issues, but does not indicate suicidal thoughts, a chronic identity struggle, or extreme mood swings."
+5,Anxiety,Anxiety,Stress,"The post focuses on coping with health anxiety and seeking peace of mind, without indicating severe clinical mood or anxiety pathology."
+6,Anxiety,Anxiety,Anxiety,"The post expresses worry and concern about future work due to anxiety and panic disorder, with no indication of suicidal thoughts or other primary conditions."
+7,Anxiety,Anxiety,Anxiety,"The post focuses on an irrational fear and excessive worry about HIV/AIDS, which is the central theme, indicating anxiety."
+8,Anxiety,Suicidal,Suicidal,"The author expresses an explicit desire to die due to a perceived pregnancy scare, even though the situation turned out to be a false alarm."
+9,Anxiety,Anxiety,Anxiety,"The post focuses on health anxiety and excessive worry about symptoms, colonoscopy, and cancer, without indicating any chronic relational/identity struggles or severe mood pathology."
+10,Anxiety,Stress,Stress,The post expresses concern and anxiety about a medical issue but does not indicate severe clinical mood or anxiety pathology.
+144,Bipolar,Bipolar,Bipolar,"The post mentions restlessness, hypomanic symptoms, and extreme mood swings related to medication side effects."
+145,Bipolar,Bipolar,Bipolar,"The post mentions experiencing bipolar moods and describes extreme mood swings, including periods of high energy and panic, which align with bipolar disorder."
+146,Bipolar,Bipolar,Bipolar,"The post describes symptoms of hypomania, including excessive energy, racing thoughts, and hypersexuality, which are characteristic of bipolar disorder."
+147,Bipolar,Bipolar,Suicidal,"The author expresses a clear desire to die and gives up, indicating an intent to end their life."
+148,Bipolar,Anxiety,Depression,"The post expresses persistent low mood and anxiety, but the primary focus is on the difficulty of finding appropriate medication and the feeling that the anxiety is not entirely situational, which aligns more with depression rather than a chronic relational/identity pattern."
+149,Bipolar,Anxiety,Anxiety,"The post expresses anxiety about the waiting period for SSI, with no indication of suicidal thoughts, bipolar symptoms, or chronic relational/identity issues."
+150,Bipolar,Bipolar,Bipolar,"The post mentions Bipolar II and describes experiencing full meltdowns and suicidal thoughts, indicating a diagnosis and symptoms of bipolar disorder."
+151,Bipolar,Bipolar,Depression,"The post expresses persistent low mood and frustration related to weight gain, without explicit suicidal thoughts or dominant chronic relational/identity struggles."
+152,Bipolar,Stress,Stress,"The post discusses concerns about medication and the appointment, focusing on stress and seeking advice rather than expressing severe clinical mood or anxiety pathology."
+153,Bipolar,Bipolar,Bipolar,"The post mentions being diagnosed with BP2 (bipolar disorder) and discusses symptoms of mania and depression, as well as prescribed medication for the condition."
+287,Depression,Depression,Depression,"The post expresses deep sadness and potential consequences of unhappy marriages on mental health, without explicit suicidal thoughts."
+289,Depression,Anxiety,Anxiety,"The post focuses on experiencing worsening anxiety despite medication, without expressing suicidal thoughts or a primary identity/relationship struggle."
+290,Depression,Depression,Suicidal,"The post expresses an implicit desire to die and a lack of perceived value in living, despite potential material success."
+291,Depression,Depression,Depression,"The post describes persistent low mood, lack of motivation, and coping struggles without explicit suicidal thoughts."
+293,Depression,Depression,Depression,"The post expresses persistent sadness and a lack of ability to cope with it, without any mention of suicidal intent, bipolar symptoms, or personality disorder themes."
+294,Depression,Depression,Personality disorder,"The post expresses chronic relational struggles and a sense of being an outcast, which aligns with a personality disorder pattern."
+295,Depression,Anxiety,Depression,"The post expresses sadness and pain related to losing a loved one, without explicit mention of suicidal thoughts or other criteria for Bipolar, Personality Disorder, or Anxiety."
+296,Depression,Depression,Depression,"The post describes a second depressive episode, abandonment trauma, and persistent low mood despite efforts to improve, without explicit suicidal thoughts."
+297,Depression,Depression,Depression,"The post describes persistent low mood, loss of interest in hobbies, significant weight loss, and suicidal thoughts, without explicit or implicit desire to end life."
+298,Depression,Anxiety,Stress,"The post describes a physical sensation during sleep without indicating severe clinical mood or anxiety pathology, suggesting it is related to stress or general life pressures."
+430,Normal,Depression,Depression,"The post expresses persistent sadness without any indication of suicidal thoughts, mania, or personality disorder themes."
+432,Normal,Normal,Normal,The post is a casual expression of sympathy without indicating any significant psychological distress.
+433,Normal,Normal,Normal,The post is brief and casual without indicating any significant psychological distress.
+434,Normal,Normal,Normal,The post is about a mundane activity and does not indicate any significant psychological distress.
+436,Normal,Depression,Normal,"The post appears to be a casual, everyday conversation without significant psychological distress."
+437,Normal,Normal,Normal,The post is a casual statement about liking classmates and does not indicate any significant psychological distress.
+438,Normal,Normal,Normal,The post appears to be a casual observation without indicating any significant psychological distress.
+439,Normal,Depression,Depression,The post expresses sadness without any indication of a wish to end their life or explicit suicidal thoughts.
+440,Normal,Normal,Normal,The post discusses a past relationship and the death of an individual without expressing any mental health symptoms or distress.
+441,Normal,Normal,Normal,"The post is a casual, everyday conversation without significant psychological distress."
+575,Personality disorder,Normal,Normal,The post discusses a movie and its availability without expressing any signs of mental health distress.
+576,Personality disorder,Depression,Depression,"The post expresses persistent low mood, loneliness, and a sense of hopelessness without explicit suicidal thoughts or a dominant focus on anxiety or personality issues."
+577,Personality disorder,Normal,Normal,The post is casual and inquires about smoking/vaping without expressing any significant psychological distress.
+579,Personality disorder,Personality disorder,Personality disorder,"The post describes struggles with social skills and identity, indicative of Avoidant Personality Disorder (AVPD), and chronic interpersonal conflict."
+580,Personality disorder,Depression,Depression,"The post describes persistent low mood, grief, and a sense of dreariness without any explicit or implicit desire to end one's life."
+581,Personality disorder,Personality disorder,Personality disorder,"The post describes persistent social anxiety and avoidance behaviors, as well as a chronic pattern of self-image instability and fear of rejection, which are characteristic of avoidant personality disorder."
+583,Personality disorder,Personality disorder,Personality disorder,"The post describes chronic relational/identity struggles, focusing on negative feedback and an avoidant personality, which aligns with Avoidant Personality Disorder (AvPD)."
+584,Personality disorder,Anxiety,Personality disorder,"The post describes a chronic pattern of self-image instability and harsh inner self-attack, which aligns with a personality disorder."
+585,Personality disorder,Suicidal,Suicidal,"The author expresses a fantasy of disappearing and starting a new life, which includes researching how to do so, indicating a desire to end their current existence, even though they explicitly state it is not a suicide attempt."
+586,Personality disorder,Depression,Depression,The post expresses deep sadness and a sense of lost potential without any explicit or implicit desire to end their life.
+718,Stress,Anxiety,Depression,"The post expresses persistent low mood and sleep disturbances without explicit suicidal thoughts, and mentions PTSD symptoms, which align more with depression than with bipolar or anxiety."
+719,Stress,Personality disorder,Personality disorder,"The post describes chronic interpersonal conflict and harsh inner self-attack tied to relationships, which suggests a personality disorder."
+720,Stress,Anxiety,Anxiety,"The post focuses on anxiety symptoms such as shaky hands and avoidance of social situations, without mentioning suicidal thoughts, bipolar disorder, or personality issues."
+721,Stress,Anxiety,Personality disorder,"The post expresses chronic interpersonal conflict and self-image instability, suggesting a pattern of relational struggles rather than a primary mood or anxiety issue."
+722,Stress,Anxiety,Anxiety,"The post describes persistent anxiety, worry, and hypervigilance without a dominant chronic relational/identity struggle or severe mood pathology."
+723,Stress,Stress,Stress,The post describes coping with the challenges of being a single father and managing multiple responsibilities without expressing severe clinical mood or anxiety pathology.
+724,Stress,Depression,Depression,"The post describes persistent low mood and loss of interest in relationships, but does not indicate a dominant chronic relational/identity pattern or explicit suicidal thoughts."
+725,Stress,Stress,Stress,"The post describes multiple stressors including a high-pressure job, personal health concerns, and a lack of support, without clear evidence of severe clinical mood or anxiety pathology."
+726,Stress,Stress,Stress,The post focuses on coping with stress and demotivation without indicating severe clinical mood or anxiety pathology.
+727,Stress,Depression,Depression,"The post describes a partner experiencing depressive states and the speaker feeling unable to continue supporting them, indicating a focus on persistent low mood and lack of support without explicit suicidal thoughts."
+860,Suicidal,Suicidal,Suicidal,"The post expresses an explicit desire to die and return to a state of being alone, indicating a wish to end their life."
+862,Suicidal,Suicidal,Suicidal,"The author expresses a strong desire to end their life and describes feeling trapped with no clear way out, indicating a suicidal intent."
+863,Suicidal,Suicidal,Suicidal,"The post expresses a desire not to live and a lack of worth, indicating a wish to end their life."
+864,Suicidal,Suicidal,Suicidal,The post expresses an explicit desire to die and escape existence.
+865,Suicidal,Suicidal,Suicidal,"The post expresses an inability to cope and a desire to end existence, indicating a wish to not wake up or escape existence."
+866,Suicidal,Suicidal,Suicidal,"The author expresses a desire to end their life and feels empty, hopeless, and unwanted, indicating a suicidal intent."
+867,Suicidal,Depression,Suicidal,"The author expresses a desire to end their life and views living as a form of slow suicide, indicating a wish to die."
+868,Suicidal,Suicidal,Suicidal,The author expresses an explicit desire to end their life and mentions suicide as the only option if they fail in their last line of defence.
+869,Suicidal,Depression,Suicidal,"The post expresses a deep sense of detachment, acceptance of a painful existence, and a lack of desire to fight back, which includes an implicit wish to end their suffering, even if not explicitly stated as a desire to die."
+870,Suicidal,Suicidal,Suicidal,The author expresses an explicit desire to die and is currently dealing with the consequences of a suicide attempt.
